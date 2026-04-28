@@ -1,0 +1,120 @@
+name: 🐛 Bug report / バグ報告
+description: Report something that does not work as expected. / 想定通りに動かない不具合を報告します。
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug. Please fill in as much as you can — even partial information is helpful.
+
+        バグ報告ありがとうございます。可能な範囲で構いませんので、以下の情報をお書きください。
+
+        > ⚠️ Please do **not** include API keys, passwords, or personal data in screenshots or text. / スクリーンショットや本文に **API キー・パスワード・個人情報を含めない** ようご注意ください。
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary / 概要
+      description: Briefly describe the bug. / 不具合の概要を簡潔に書いてください。
+      placeholder: |
+        e.g. The app crashes when I press Cmd+Shift+M on a long note.
+        例: 長いノートで Cmd+Shift+M を押すとアプリがクラッシュする。
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
+      description: How can we reproduce the problem? / どうすれば再現できますか？
+      placeholder: |
+        1. Open InkCalc / InkCalc を開く
+        2. Type "..." / 「...」と入力する
+        3. Press ⌘⇧M / ⌘⇧M を押す
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / 期待した動作
+      description: What did you expect to happen? / どうなることを期待していましたか？
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior / 実際の動作
+      description: What actually happened? Include error messages if any. / 実際は何が起きましたか？エラーメッセージがあれば貼り付けてください。
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version / macOS のバージョン
+      description: Apple menu → About This Mac. / アップルメニュー → このMacについて。
+      placeholder: e.g. macOS 15.4 (Sequoia)
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: InkCalc version / InkCalc のバージョン
+      description: Menu bar → InkCalc → About InkCalc. / メニューバー → InkCalc → InkCalc について。
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mac_chip
+    attributes:
+      label: Mac chip / Mac のチップ
+      options:
+        - Apple Silicon (M1 / M2 / M3 / M4 …)
+        - Intel
+        - Not sure / 分からない
+    validations:
+      required: false
+
+  - type: dropdown
+    id: ai_backend
+    attributes:
+      label: Are you using AI features? / AI 機能を利用していますか？
+      description: If the bug involves AI features (⌘⇧I / ⌘⇧F / ⌘⇧M / ⌘⇧J), select the backend. / AI 機能関連の場合、利用中のバックエンドを選択してください。
+      options:
+        - Not related to AI / AI 機能とは無関係
+        - Anthropic Claude
+        - OpenAI ChatGPT
+        - Apple Intelligence (on-device / オンデバイス)
+        - Not sure / 分からない
+    validations:
+      required: false
+
+  - type: dropdown
+    id: storage
+    attributes:
+      label: Where is your notes folder stored? / ノートフォルダの保存場所
+      description: Helpful for sync‑related issues. / 同期関連の不具合の調査に役立ちます。
+      options:
+        - Local (Mac internal storage) / Mac 内部ストレージ
+        - iCloud Drive
+        - Other cloud (Dropbox, Google Drive, etc.) / その他クラウド
+        - Not sure / 分からない
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots / logs / additional context / スクリーンショット・ログ・補足情報
+      description: |
+        Drag‑and‑drop screenshots or screen recordings here. Crash logs (Console.app → Crash Reports → InkCalc) are very helpful.
+        スクリーンショットや画面収録をドラッグ＆ドロップで貼り付けられます。クラッシュログ（Console.app → クラッシュレポート → InkCalc）があると非常に助かります。
+    validations:
+      required: false

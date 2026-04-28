@@ -1,0 +1,65 @@
+name: 💡 Feature request / 機能リクエスト
+description: Suggest a new feature or improvement. / 新機能や改善のアイデアを提案します。
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your idea! Please describe what you would like to see and why.
+
+        アイデアの提案ありがとうございます。どんな機能が欲しいか、なぜ必要かをお書きください。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve? / どんな課題を解決しますか？
+      description: |
+        What are you trying to do? What is hard or impossible today?
+        どんなことをしたいですか？現状で困っていることは何ですか？
+      placeholder: |
+        e.g. I want to do tax calculations using Japanese yen with consumption tax.
+        例: 日本円の消費税込み計算をしたい。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution / 提案する解決方法
+      description: |
+        How do you imagine this working? Sketches, syntax examples, or screenshots are welcome.
+        どう動くと良いですか？想定する記法・操作・画面イメージなど。
+      placeholder: |
+        e.g. Support `1100円 内税` and `1000円 + 税` syntax.
+        例: `1100円 内税` や `1000円 + 税` のような記法をサポートする。
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 検討した代替案
+      description: Other ways you have tried, or workarounds you currently use. / 他に試した方法や現在の回避策。
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: How important is this to you? / どのくらい重要ですか？
+      options:
+        - Nice to have / あると嬉しい
+        - Would use frequently / 頻繁に使う
+        - Blocking my use of InkCalc / これがないと使えない
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 補足情報
+      description: Anything else that would help us understand the request. / その他、提案を理解する助けになる情報。
+    validations:
+      required: false

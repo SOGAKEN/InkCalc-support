@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 InkCalc README (English / 日本語)
+    url: https://github.com/SOGAKEN/InkCalc/blob/main/README.md
+    about: Feature list, keyboard shortcuts, and how to use the app. / 機能一覧・ショートカット・使い方はこちら。
+  - name: 🔒 Privacy Policy / プライバシーポリシー
+    url: https://github.com/SOGAKEN/InkCalc/blob/main/PRIVACY.md
+    about: How InkCalc handles your data, including AI features. / AI 機能を含むデータの取り扱いについて。
+  - name: 🔍 Search existing issues / 既存の Issue を検索
+    url: https://github.com/SOGAKEN/InkCalc-support/issues?q=is%3Aissue
+    about: Your question may already be answered. / 同じ質問が既に投稿されているかもしれません。

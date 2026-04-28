@@ -1,0 +1,60 @@
+name: ❓ Question / Help / 質問・使い方
+description: Ask how to use a feature or get help. / 使い方の質問・操作方法を聞きたい場合。
+title: "[Question] "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question about InkCalc? Please check the README first — your question may already be answered.
+
+        InkCalc の使い方についての質問はこちらから。まずは README をご確認いただくと、答えが見つかるかもしれません。
+
+        - 📖 README (English): <https://github.com/SOGAKEN/InkCalc/blob/main/README.md>
+        - 📖 README (日本語版もこちら): 上記 README に日本語の説明があります。
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question / 質問内容
+      description: What would you like to know? / 何を知りたいですか？
+      placeholder: |
+        e.g. How can I sum only specific lines instead of all lines above?
+        例: 「全行ではなく特定の行だけを合計する」にはどうすればいいですか？
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried? / これまでに試したこと
+      description: Approaches you have already attempted, or what you searched for. / 試した操作・検索したキーワードなど。
+    validations:
+      required: false
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version / macOS のバージョン
+      placeholder: e.g. macOS 15.4 (Sequoia)
+    validations:
+      required: false
+
+  - type: input
+    id: app_version
+    attributes:
+      label: InkCalc version / InkCalc のバージョン
+      placeholder: e.g. 1.0.0
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots / additional context / スクリーンショット・補足
+      description: |
+        Drag‑and‑drop screenshots if helpful. Please do not include API keys or personal data.
+        必要に応じてスクリーンショットを添付してください。API キー・個人情報は含めないでください。
+    validations:
+      required: false
