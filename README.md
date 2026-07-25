@@ -4,9 +4,9 @@ Support and feedback repository for **InkCalc**, a notepad‑style calculator fo
 
 > 🇯🇵 [日本語版はこちら / Japanese version](./README.ja.md)
 
-- Main app repository: <https://github.com/SOGAKEN/InkCalc>
-- Privacy policy: <https://github.com/SOGAKEN/InkCalc/blob/main/PRIVACY.md>
-- Feature list & user guide: <https://github.com/SOGAKEN/InkCalc/blob/main/README.md>
+- Website: <https://inkcalc.app>
+- Privacy policy: <https://inkcalc.app/privacy>
+- Feature list & user guide: <https://inkcalc.app/guide/>
 
 This repository is intended as the **App Store Support URL** for InkCalc. It does not contain application source code — please use it only to:
 
@@ -74,10 +74,14 @@ For bug reports, including the following helps a lot:
 
 InkCalc does **not** collect any data on the developer side. There is no telemetry, no analytics, and no developer‑run server. See the full privacy policy:
 
-→ <https://github.com/SOGAKEN/InkCalc/blob/main/PRIVACY.md>
+→ <https://inkcalc.app/privacy>
 
 ---
 
 ## License
 
-Issues, comments, and any text you submit to this repository are provided under the assumption that they may be used by the developer to investigate and fix problems in InkCalc. The InkCalc application itself is distributed under the [MIT License](https://github.com/SOGAKEN/InkCalc/blob/main/LICENSE).
+Issues, comments, and any text you submit to this repository are provided under the assumption that they may be used by the developer to investigate and fix problems in InkCalc.
+
+InkCalc itself is proprietary software — its source code is not public. Copies obtained from the App Store are licensed to you under the end user license agreement shown at the point of download (currently Apple's Standard EULA):
+
+→ <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
