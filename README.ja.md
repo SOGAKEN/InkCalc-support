@@ -4,9 +4,9 @@ macOS 向けのノートパッド型計算機 **InkCalc** のサポート・フ�
 
 > 🇬🇧 [English version](./README.md)
 
-- アプリ本体リポジトリ: <https://github.com/SOGAKEN/InkCalc>
-- プライバシーポリシー: <https://github.com/SOGAKEN/InkCalc/blob/main/PRIVACY.md>
-- 機能一覧・使い方: <https://github.com/SOGAKEN/InkCalc/blob/main/README.md>
+- 公式サイト: <https://inkcalc.app/ja/>
+- プライバシーポリシー: <https://inkcalc.app/ja/privacy>
+- 機能一覧・使い方: <https://inkcalc.app/ja/guide/>
 
 このリポジトリは InkCalc の **App Store サポート URL** として用意しています。アプリのソースコードは含まれません。以下の用途にのみご利用ください。
 
@@ -74,10 +74,14 @@ Issue を作成する: <https://github.com/SOGAKEN/InkCalc-support/issues/new/ch
 
 InkCalc は開発者側で一切のデータを収集しません。テレメトリ・利用解析・開発者サーバーへの送信はありません。詳細は下記のプライバシーポリシーをご確認ください。
 
-→ <https://github.com/SOGAKEN/InkCalc/blob/main/PRIVACY.md>
+→ <https://inkcalc.app/ja/privacy>
 
 ---
 
 ## ライセンス
 
-このリポジトリへの Issue・コメント等の投稿内容は、InkCalc の問題調査・修正のために開発者が利用することを前提としています。InkCalc アプリ本体は [MIT License](https://github.com/SOGAKEN/InkCalc/blob/main/LICENSE) で配布されています。
+このリポジトリへの Issue・コメント等の投稿内容は、InkCalc の問題調査・修正のために開発者が利用することを前提としています。
+
+InkCalc 本体はプロプライエタリソフトウェアで、ソースコードは公開していません。App Store で入手したコピーは、ダウンロード時に提示される EULA（現行は Apple 標準 EULA）に従って利用許諾されます。
+
+→ <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
